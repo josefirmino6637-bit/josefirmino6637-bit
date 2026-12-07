@@ -1,16 +1,20 @@
-## Hi there 👋
+# José Idelfonso Xavier Firmino
 
-<!--
-**josefirmino6637-bit/josefirmino6637-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor em transição para tecnologia, formado em Análise e Desenvolvimento de Sistemas. Trabalho com desenvolvimento web, Firebase, automação de processos e suporte de TI, unindo experiência operacional, atendimento ao público e resolução de problemas sob pressão.
 
-Here are some ideas to get you started:
+## Tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+HTML5 · CSS3 · JavaScript · Firebase · Firestore · Git · GitHub · GitHub Pages · SQL · Redes · Windows Server
+
+## Projetos em destaque
+
+- **SmartDriveStore** — sistema de produtos e estoque com autenticação e Cloud Firestore.
+- **Portfólio profissional** — site responsivo com modo escuro persistente.
+- **Controle de estoque** — cadastro e acompanhamento de produtos.
+- **Automação de relatórios de vendas** — organização e geração de relatórios.
+- **Guias de suporte de TI** — procedimentos práticos de suporte e infraestrutura.
+
+## Contato
+
+- LinkedIn: https://www.linkedin.com/in/jose-firmino-157981337
+- Portfólio: https://josefirmino6637-bit.github.io/meu-primeiro-projeto-web/
