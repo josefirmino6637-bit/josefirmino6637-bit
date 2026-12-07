@@ -1,18 +1,19 @@
 # José Idelfonso Xavier Firmino
 
-Motorista de ônibus em transição para tecnologia, formado em Análise e Desenvolvimento de Sistemas. Estudo e pratico desenvolvimento web, Firebase, automação de processos e suporte de TI, unindo experiência operacional, atendimento ao público e resolução de problemas sob pressão.
+Motorista de ônibus em transição para tecnologia, Tecnólogo em Análise e Desenvolvimento de Sistemas pela UNISAN. Busco minha primeira oportunidade em Suporte Técnico, Infraestrutura de TI ou Desenvolvimento Web, ainda sem experiência profissional na área.
 
-## Tecnologias
-
-HTML5 · CSS3 · JavaScript · Firebase · Firestore · Git · GitHub · GitHub Pages · SQL · Redes · Windows Server
+Minha experiência no transporte me deu responsabilidade, cumprimento de normas, atenção a procedimentos, atendimento ao público e capacidade de resolver problemas sob pressão. Nos projetos abaixo, aplico minha formação em automação, suporte, redes e desenvolvimento web.
 
 ## Projetos em destaque
 
-- **SmartDriveStore** — sistema de produtos e estoque com autenticação e Cloud Firestore.
-- **Portfólio profissional** — site responsivo com modo escuro persistente.
-- **Controle de estoque** — cadastro e acompanhamento de produtos.
-- **Automação de relatórios de vendas** — organização e geração de relatórios.
-- **Guias de suporte de TI** — procedimentos práticos de suporte e infraestrutura.
+- **[Automação de relatórios de vendas](https://github.com/josefirmino6637-bit/automacao-relatorios-vendas)** — projeto funcionando em Node.js e ExcelJS: lê um CSV, valida os registros, calcula receita, itens vendidos e ticket médio e gera uma planilha Excel formatada, com testes automatizados.
+- **[Guias de suporte de TI](https://github.com/josefirmino6637-bit/guias-de-suporte-ti)** — procedimentos práticos de diagnóstico para Windows, Microsoft 365, impressoras, hardware, redes e registro de chamados.
+- **[Controle de estoque](https://github.com/josefirmino6637-bit/Controle-de-estoque)** — cadastro e acompanhamento de produtos com HTML, CSS, JavaScript, Firebase Authentication e Cloud Firestore.
+- **[Portfólio profissional](https://josefirmino6637-bit.github.io/meu-primeiro-projeto-web/)** — site responsivo em HTML, CSS e JavaScript, com modo escuro persistente e links para os projetos.
+
+## Tecnologias e conhecimentos
+
+Node.js · ExcelJS · Testes automatizados · JavaScript · HTML5 · CSS3 · Firebase · Firestore · Git · GitHub · GitHub Pages · SQL · Windows · Windows Server · Microsoft 365 · Redes de computadores · Suporte técnico
 
 ## Contato
 
