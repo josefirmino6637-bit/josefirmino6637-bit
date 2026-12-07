@@ -1,6 +1,6 @@
 # José Idelfonso Xavier Firmino
 
-Desenvolvedor em transição para tecnologia, formado em Análise e Desenvolvimento de Sistemas. Trabalho com desenvolvimento web, Firebase, automação de processos e suporte de TI, unindo experiência operacional, atendimento ao público e resolução de problemas sob pressão.
+Motorista de ônibus em transição para tecnologia, formado em Análise e Desenvolvimento de Sistemas. Estudo e pratico desenvolvimento web, Firebase, automação de processos e suporte de TI, unindo experiência operacional, atendimento ao público e resolução de problemas sob pressão.
 
 ## Tecnologias
 
