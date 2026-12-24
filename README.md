@@ -27,13 +27,6 @@ Serviços que já faço na prática, em casa, com as ferramentas que tenho — s
 
 Guias que escrevi a partir dessa experiência: **[Guias de manutenção de hardware](https://github.com/josefirmino6637-bit/guias-manutencao-hardware)**
 
-## Estudando agora
-
-- **Cisco Networking Academy** — Conceitos Básicos de Redes e Introduction to Cybersecurity (em andamento)
-- **Fortinet** — Cybersecurity and Cloud Fundamentals (em andamento)
-
-Cursos em andamento, ainda sem certificado. Atualizo esta seção conforme concluo cada etapa.
-
 ## Tecnologias e conhecimentos
 
 Node.js · ExcelJS · Testes automatizados · JavaScript · HTML5 · CSS3 · Firebase · Firestore · Git · GitHub · GitHub Pages · SQL · Windows · Windows Server · Microsoft 365 · Redes de computadores · Suporte técnico
