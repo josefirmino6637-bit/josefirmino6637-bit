@@ -6,6 +6,7 @@ Minha experiência no transporte me deu responsabilidade, cumprimento de normas,
 
 ## Projetos em destaque
 
+- **[Sistema de Chamados — Suporte de TI](https://github.com/josefirmino6637-bit/sistema-chamados-suporte-ti)** — sistema web de registro de chamados (categoria, prioridade e status) e inventário de equipamentos, em HTML, CSS e JavaScript, com painel de indicadores e dados fictícios salvos no navegador.
 - **[Automação de relatórios de vendas](https://github.com/josefirmino6637-bit/automacao-relatorios-vendas)** — projeto funcionando em Node.js e ExcelJS: lê um CSV, valida os registros, calcula receita, itens vendidos e ticket médio e gera uma planilha Excel formatada, com testes automatizados.
 - **[Guias de suporte de TI](https://github.com/josefirmino6637-bit/guias-de-suporte-ti)** — procedimentos práticos de diagnóstico para Windows, Microsoft 365, impressoras, hardware, redes e registro de chamados.
 - **[Controle de estoque](https://github.com/josefirmino6637-bit/Controle-de-estoque)** — cadastro e acompanhamento de produtos com HTML, CSS, JavaScript, Firebase Authentication e Cloud Firestore. [Demonstração](https://josefirmino6637-bit.github.io/Controle-de-estoque/) (requer login de operador)
