@@ -14,6 +14,18 @@ Minha experiência no transporte me deu responsabilidade, cumprimento de normas,
 - **[Quiz de tecnologia](https://github.com/josefirmino6637-bit/quiz-tech)** — quiz interativo em HTML, CSS e JavaScript, com pontuação e tela de resultado. [Jogar a demonstração](https://josefirmino6637-bit.github.io/quiz-tech/)
 - **[Portfólio profissional](https://josefirmino6637-bit.github.io/meu-primeiro-projeto-web/)** — site responsivo em HTML, CSS e JavaScript, com modo escuro persistente e links para os projetos.
 
+## Experiência prática em hardware e manutenção
+
+Serviços que já faço na prática, em casa, com as ferramentas que tenho — sem bancada completa de assistência técnica:
+
+- Troca de tela de celular iPhone e Android
+- Troca de barra/barramento de LED e consertos de TV
+- Instalação de SSD em Xbox e em notebook; upgrade de memória RAM em notebook
+- Suporte presencial: fui à casa de um colega cuja TV não conectava no Wi-Fi, restaurei o sistema da TV e voltou ao normal
+- Trabalhos de software e sistemas: instalação, configuração e diagnóstico
+
+Guias que escrevi a partir dessa experiência: **[Guias de manutenção de hardware](https://github.com/josefirmino6637-bit/guias-manutencao-hardware)**
+
 ## Estudando agora
 
 - **Cisco Networking Academy** — Conceitos Básicos de Redes e Introduction to Cybersecurity (em andamento)
